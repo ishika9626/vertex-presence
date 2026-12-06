@@ -1,0 +1,35 @@
+====================================
+  ATTENDANCE SYSTEM - START HERE
+====================================
+
+STEP 1: Double-click "run-dev.bat"
+
+STEP 2: Wait for this message in the window:
+        "✓ Ready in Xms"
+        or
+        "- Local: http://localhost:3000"
+
+STEP 3: Open your web browser
+
+STEP 4: Go to: http://localhost:3000/db-init
+
+STEP 5: Click the big red button "Initialize Database"
+
+STEP 6: After you see success, go to: http://localhost:3000
+
+STEP 7: Login with:
+        teacher1 / password123
+        OR
+        student1 / password123
+
+DONE! You're in the system.
+
+====================================
+
+NOTES:
+- Keep the black command window open while using the site
+- Press Ctrl+C in that window to stop the server
+- Step 4-5 only needed ONCE (first time)
+- If you get login errors, repeat steps 4-5
+
+====================================

@@ -1,0 +1,111 @@
+{
+  "users": {
+    "columns": [
+      "id",
+      "username",
+      "password",
+      "name",
+      "type",
+      "chip_id",
+      "employee_id",
+      "created_at"
+    ],
+    "rows": [
+      {
+        "id": 1,
+        "username": "admin",
+        "password": "admin",
+        "name": "Administrator",
+        "type": "teacher",
+        "chip_id": null,
+        "employee_id": "EMP001",
+        "created_at": "2025-11-22T00:00:00.000Z"
+      },
+      {
+        "username": "24BDA70211",
+        "password": "Ishika@19",
+        "name": "manveen",
+        "type": "student",
+        "chip_id": "133",
+        "employee_id": null,
+        "id": 2
+      },
+      {
+        "username": "nikhil",
+        "password": "1234",
+        "name": "nIKHIL SAHU",
+        "type": "teacher",
+        "chip_id": null,
+        "employee_id": "12",
+        "id": 3
+      }
+    ]
+  },
+  "subjects": {
+    "columns": [
+      "id",
+      "code",
+      "name",
+      "color",
+      "created_at"
+    ],
+    "rows": [
+      {
+        "id": 1,
+        "code": "MATH101",
+        "name": "Mathematics",
+        "color": "bg-blue-600",
+        "created_at": "2025-11-22T00:00:00.000Z"
+      }
+    ]
+  },
+  "classes": {
+    "columns": [
+      "id",
+      "class_name",
+      "day",
+      "time",
+      "room",
+      "student_count",
+      "type",
+      "teacher_id",
+      "subject_id",
+      "created_at"
+    ],
+    "rows": []
+  },
+  "teacher_classes": {
+    "columns": [
+      "id",
+      "teacher_id",
+      "class_name"
+    ],
+    "rows": []
+  },
+  "attendance": {
+    "columns": [
+      "id",
+      "chip_id",
+      "user_id",
+      "subject_id",
+      "class_name",
+      "status",
+      "session",
+      "timestamp",
+      "headcount"
+    ],
+    "rows": [
+      {
+        "id": 1,
+        "chip_id": "HEADCOUNT",
+        "user_id": null,
+        "subject_id": 1,
+        "class_name": "Auto",
+        "status": "present",
+        "session": "headcount-fallback",
+        "timestamp": "2025-11-22T00:00:00.000Z",
+        "headcount": 3
+      }
+    ]
+  }
+}

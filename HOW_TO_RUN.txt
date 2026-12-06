@@ -1,0 +1,54 @@
+====================================
+  HOW TO RUN THE ATTENDANCE SYSTEM
+====================================
+
+>>> DOUBLE-CLICK: run-dev.bat <<<
+
+That's it! The script will:
+✓ Clean up incompatible files
+✓ Check Node.js installation  
+✓ Install dependencies
+✓ Start the server
+
+====================================
+  FIRST TIME SETUP (IMPORTANT!)
+====================================
+
+After the server starts:
+
+1. Open browser to: http://localhost:3000/db-init
+
+2. Click "Initialize Database" button
+
+3. Return to: http://localhost:3000
+
+4. Login with:
+   Username: teacher1
+   Password: password123
+   
+   OR
+   
+   Username: student1  
+   Password: password123
+
+====================================
+  TROUBLESHOOTING
+====================================
+
+ERROR: Node.js not found
+→ Install Node.js from https://nodejs.org/
+→ Restart your computer after installing
+→ Run run-dev.bat again
+
+ERROR: Cannot login / Database errors
+→ Go to http://localhost:3000/db-init
+→ Click "Initialize Database"
+→ Try logging in again
+
+ERROR: Port 3000 in use
+→ Close other programs
+→ Or edit package.json, change "dev" script to:
+  "dev": "next dev -p 3001"
+
+====================================
+
